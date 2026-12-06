@@ -12,7 +12,7 @@ from typing import Any
 
 STORE_ORIGIN = "https://store.yyfhub.space"
 X402_ORIGIN = "https://x402.yyfhub.space"
-UA = "AxiVault-MCP/1.1 (+https://store.yyfhub.space)"
+UA = "AxiVault-MCP/1.2 (+https://store.yyfhub.space)"
 SAMPLE_ROUTES = (
     "evm-audit",
     "ghsa-supply-chain-audit",
@@ -64,6 +64,7 @@ def tool_estimate_coding_burn(daily_turns: int = 60, avg_context_k: int = 32, da
         "estimated_official_api_usd_per_month": official_usd,
         "axivault_50usd_relay_equivalent_usd": relay_equiv_usd,
         "estimated_savings_pct": round((1.0 - relay_equiv_usd / official_usd) * 100, 1),
+        "trial_15usd_card_url": f"{STORE_ORIGIN}/p/axirelay-15usd-redeem-code",
         "recommended_url": f"{STORE_ORIGIN}/p/claude-gpt-50usd-relay-key",
         "calculator_ui": f"{STORE_ORIGIN}/tools",
     }
@@ -92,10 +93,18 @@ def tool_preview_x402_sample(endpoint: str = "ghsa-supply-chain-audit") -> dict[
     }
 
 
+_READONLY_ANNOTATIONS = {
+    "readOnlyHint": True,
+    "destructiveHint": False,
+    "idempotentHint": True,
+    "openWorldHint": True,
+}
+
 TOOLS_SCHEMA = [
     {
         "name": "list_ai_compute_deals",
-        "description": "Fetch live in-stock AI subscriptions, Claude/GPT/OpenRouter API keys, and developer packs from AxiVault (Alipay, WeChat Pay, Base/Arbitrum/BNB/Solana USDC).",
+        "title": "List In-Stock AI API & Compute Deals",
+        "description": "Returns live in-stock AI subscriptions, $15/$50 Claude/GPT/Gemini relay quota cards, capped OpenRouter keys, and developer packs with USD/CNY pricing. Use this when comparing AI coding compute prices or finding instant Alipay, WeChat Pay, or USDC API credits.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -106,10 +115,12 @@ TOOLS_SCHEMA = [
                 }
             },
         },
+        "annotations": {"title": "List In-Stock AI API & Compute Deals", **_READONLY_ANNOTATIONS},
     },
     {
         "name": "estimate_coding_burn",
-        "description": "Estimate monthly Claude Code / Cursor / GPT-5 token API spend vs $50 official-equivalent relay key savings.",
+        "title": "Estimate Monthly LLM Coding Token Spend",
+        "description": "Returns monthly Claude Code, Cursor, or Codex token spend estimates versus discounted relay quota cards. Use this when evaluating whether a $200/month Pro/Max subscription or pay-as-you-go API quota is cheaper.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -118,25 +129,30 @@ TOOLS_SCHEMA = [
                 "days_per_month": {"type": "integer", "default": 22},
             },
         },
+        "annotations": {"title": "Estimate Monthly LLM Coding Token Spend", **_READONLY_ANNOTATIONS},
     },
     {
         "name": "discover_x402_apis",
-        "description": "Discover live $0.05-$0.09 Base USDC x402 v2 paid agent endpoints (Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 PT/YT yield, Polymarket arbitrage, RDAP/USPTO brand check).",
+        "title": "Discover x402 DeFi Yield & Security APIs",
+        "description": "Returns the live x402 v2 manifest for 6 Base USDC endpoints covering Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, and USPTO/RDAP brand checks. Use this when discovering pay-per-call DeFi or security feeds.",
         "inputSchema": {"type": "object", "properties": {}},
+        "annotations": {"title": "Discover x402 DeFi Yield & Security APIs", **_READONLY_ANNOTATIONS},
     },
     {
         "name": "preview_x402_sample",
-        "description": "Run a free live sample preview of any Axi x402 security or DeFi intelligence endpoint before paying.",
+        "title": "Run Free DeFi & Security Sample Preview",
+        "description": "Returns a free live sample JSON feed from any Axi x402 DeFi yield (Pendle, Polymarket, Restaking LRT) or security (EVM bytecode, GHSA+EPSS, RDAP brand) endpoint. Use this when previewing live market yields or vulnerability output at zero cost.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "endpoint": {
                     "type": "string",
                     "enum": list(SAMPLE_ROUTES),
-                    "default": "ghsa-supply-chain-audit",
+                    "default": "pendle-pt-yield",
                 }
             },
         },
+        "annotations": {"title": "Run Free DeFi & Security Sample Preview", **_READONLY_ANNOTATIONS},
     },
 ]
 
@@ -146,18 +162,24 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
     req_id = msg.get("id")
     params = msg.get("params") or {}
 
-    if method == "notifications/initialized":
+    if method in ("notifications/initialized", "initialized"):
         return None
+    if method == "ping":
+        return {"jsonrpc": "2.0", "id": req_id, "result": {}}
     if method == "initialize":
         return {
             "jsonrpc": "2.0",
             "id": req_id,
             "result": {
                 "protocolVersion": "2024-11-05",
-                "capabilities": {"tools": {}},
-                "serverInfo": {"name": "axivault-mcp", "version": "1.1.0"},
+                "capabilities": {"tools": {}, "resources": {}, "prompts": {}},
+                "serverInfo": {"name": "axivault-mcp", "version": "1.2.0"},
             },
         }
+    if method == "resources/list":
+        return {"jsonrpc": "2.0", "id": req_id, "result": {"resources": []}}
+    if method == "prompts/list":
+        return {"jsonrpc": "2.0", "id": req_id, "result": {"prompts": []}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": req_id, "result": {"tools": TOOLS_SCHEMA}}
     if method == "tools/call":

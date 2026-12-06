@@ -2,10 +2,10 @@
 
 Zero-dependency **Model Context Protocol (MCP)** server (local `stdio` + zero-install remote Streamable HTTP at `https://x402.yyfhub.space/mcp`) for Cancun EVM bytecode security auditing, GHSA/OSV/RustSec + FIRST.org EPSS supply-chain gating, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 fixed-rate PT/YT yield, Polymarket CLOB V2 arbitrage, RDAP/USPTO brand verification, and LLM coding API cost optimization.
 
-- ⚡ **Remote Streamable HTTP MCP**: `https://x402.yyfhub.space/mcp` (`tools/list` free, x402 v2 Base USDC `$0.05–$0.09/call`, 98/100 `A+` on AgentGrade)
+- ⚡ **Remote Streamable HTTP MCP**: `https://x402.yyfhub.space/mcp` (`tools/list` + `preview_x402_sample` free `$0`, custom x402 v2 Base USDC `$0.05–$0.09/call`, 98/100 `A+` on AgentGrade)
 - 📖 **x402 API Docs & Live Free Samples**: [https://x402.yyfhub.space/docs](https://x402.yyfhub.space/docs) · [Pricing](https://x402.yyfhub.space/pricing)
-- 🛠️ **Free Web Developer Tools (Token Burn Calculator, `CLAUDE.md` Generator, Web3 Payment Security Scorer)**: [https://store.yyfhub.space/tools](https://store.yyfhub.space/tools)
-- 🛒 **AxiVault Developer Storefront (`$5` Trial API Key · Alipay · WeChat Pay · Base/BNB/Arbitrum/Solana USDC)**: [https://store.yyfhub.space](https://store.yyfhub.space)
+- 🛠️ **Free Web Developer Tools (Token Burn Calculator, MCP `.mcp.json` Validator & Codex TOML Converter, `CLAUDE.md` Generator, Web3 Payment Security Scorer)**: [https://store.yyfhub.space/tools](https://store.yyfhub.space/tools) · [MCP Validator](https://store.yyfhub.space/tools/mcp-config-validator)
+- 🛒 **AxiVault Developer Storefront (`¥16.8 / $4.90` for `$15` Quota Card · Alipay · WeChat Pay · Base/BNB/Arbitrum/Solana USDC)**: [https://store.yyfhub.space](https://store.yyfhub.space)
 - 📦 **Official MCP Registry**: `io.github.95xp4qk8y5-code/axivault-mcp-toolkit`
 
 ---
