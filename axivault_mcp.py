@@ -12,7 +12,15 @@ from typing import Any
 
 STORE_ORIGIN = "https://store.yyfhub.space"
 X402_ORIGIN = "https://x402.yyfhub.space"
-UA = "AxiVault-MCP/1.0 (+https://store.yyfhub.space)"
+UA = "AxiVault-MCP/1.1 (+https://store.yyfhub.space)"
+SAMPLE_ROUTES = (
+    "evm-audit",
+    "ghsa-supply-chain-audit",
+    "restaking-lrt-risk",
+    "pendle-pt-yield",
+    "polymarket-yield",
+    "brand-check",
+)
 
 
 def _get_json(url: str) -> Any:
@@ -66,8 +74,21 @@ def tool_discover_x402_apis() -> dict[str, Any]:
     return {
         "x402_origin": X402_ORIGIN,
         "docs_url": f"{X402_ORIGIN}/docs",
+        "pricing_url": f"{X402_ORIGIN}/pricing",
         "skill_md": f"{X402_ORIGIN}/skill.md",
         "manifest": manifest,
+    }
+
+
+def tool_preview_x402_sample(endpoint: str = "ghsa-supply-chain-audit") -> dict[str, Any]:
+    slug = endpoint.strip().strip("/").removeprefix("v1/")
+    if slug not in SAMPLE_ROUTES:
+        raise ValueError(f"Unsupported endpoint '{slug}'. Choose one of: {', '.join(SAMPLE_ROUTES)}")
+    sample_data = _get_json(f"{X402_ORIGIN}/v1/{slug}/sample")
+    return {
+        "sample_endpoint": f"{X402_ORIGIN}/v1/{slug}/sample",
+        "paid_full_endpoint": f"{X402_ORIGIN}/v1/{slug}",
+        "data": sample_data,
     }
 
 
@@ -100,8 +121,22 @@ TOOLS_SCHEMA = [
     },
     {
         "name": "discover_x402_apis",
-        "description": "Discover live $0.05 Base USDC x402 paid agent endpoints (EVM bytecode security audit, global brand/domain availability, Polymarket arbitrage).",
+        "description": "Discover live $0.05-$0.09 Base USDC x402 v2 paid agent endpoints (Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 PT/YT yield, Polymarket arbitrage, RDAP/USPTO brand check).",
         "inputSchema": {"type": "object", "properties": {}},
+    },
+    {
+        "name": "preview_x402_sample",
+        "description": "Run a free live sample preview of any Axi x402 security or DeFi intelligence endpoint before paying.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "endpoint": {
+                    "type": "string",
+                    "enum": list(SAMPLE_ROUTES),
+                    "default": "ghsa-supply-chain-audit",
+                }
+            },
+        },
     },
 ]
 
@@ -120,7 +155,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "axivault-mcp", "version": "1.0.0"},
+                "serverInfo": {"name": "axivault-mcp", "version": "1.1.0"},
             },
         }
     if method == "tools/list":
@@ -139,6 +174,8 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
                 )
             elif tname == "discover_x402_apis":
                 out = tool_discover_x402_apis()
+            elif tname == "preview_x402_sample":
+                out = tool_preview_x402_sample(str(args.get("endpoint") or "ghsa-supply-chain-audit"))
             else:
                 return {"jsonrpc": "2.0", "id": req_id, "error": {"code": -32601, "message": f"Unknown tool: {tname}"}}
             return {

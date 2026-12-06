@@ -1,23 +1,35 @@
-# AxiVault MCP Toolkit & AI Coding Cost Calculator (`claude-code` / `cursor` / `x402`)
+# AxiVault & x402 Security/DeFi Intelligence MCP (`io.github.95xp4qk8y5-code/axivault-mcp-toolkit`)
 
-Zero-dependency **Model Context Protocol (MCP)** server and interactive developer utilities for estimating LLM coding API burn, discovering capped multi-model API keys & AI workspace plans, and calling **`$0.05` Base USDC x402** verification endpoints.
+Zero-dependency **Model Context Protocol (MCP)** server (local `stdio` + zero-install remote Streamable HTTP at `https://x402.yyfhub.space/mcp`) for Cancun EVM bytecode security auditing, GHSA/OSV/RustSec + FIRST.org EPSS supply-chain gating, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 fixed-rate PT/YT yield, Polymarket CLOB V2 arbitrage, RDAP/USPTO brand verification, and LLM coding API cost optimization.
 
-- 🛠️ **Free Web Tools (Token Burn Calculator, `CLAUDE.md` Generator, Web3 Payment Security Scorer)**: [https://store.yyfhub.space/tools](https://store.yyfhub.space/tools)
-- 🛒 **AxiVault Developer Storefront (Alipay · WeChat Pay · Base/BNB/Arbitrum/Solana USDC)**: [https://store.yyfhub.space](https://store.yyfhub.space)
-- ⚡ **x402 Autonomous Agent APIs (`$0.05` Base USDC / call)**: [https://x402.yyfhub.space/docs](https://x402.yyfhub.space/docs)
-- 𝕏 **Updates & Support**: [@wzlmmm](https://x.com/wzlmmm)
+- ⚡ **Remote Streamable HTTP MCP**: `https://x402.yyfhub.space/mcp` (`tools/list` free, x402 v2 Base USDC `$0.05–$0.09/call`, 98/100 `A+` on AgentGrade)
+- 📖 **x402 API Docs & Live Free Samples**: [https://x402.yyfhub.space/docs](https://x402.yyfhub.space/docs) · [Pricing](https://x402.yyfhub.space/pricing)
+- 🛠️ **Free Web Developer Tools (Token Burn Calculator, `CLAUDE.md` Generator, Web3 Payment Security Scorer)**: [https://store.yyfhub.space/tools](https://store.yyfhub.space/tools)
+- 🛒 **AxiVault Developer Storefront (`$5` Trial API Key · Alipay · WeChat Pay · Base/BNB/Arbitrum/Solana USDC)**: [https://store.yyfhub.space](https://store.yyfhub.space)
+- 📦 **Official MCP Registry**: `io.github.95xp4qk8y5-code/axivault-mcp-toolkit`
 
 ---
 
-## Quick Start (Zero Dependencies — Python 3.10+ Stdlib Only)
+## Connect in 10 Seconds
 
+### Option A — Remote Streamable HTTP (`0` install)
+```json
+{
+  "mcpServers": {
+    "axi-x402": {
+      "type": "streamable-http",
+      "url": "https://x402.yyfhub.space/mcp"
+    }
+  }
+}
+```
+
+### Option B — Local Zero-Dependency Python `stdio` (`Python 3.10+` stdlib only)
 ```bash
 git clone https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit.git
 cd axivault-mcp-toolkit
 python3 axivault_mcp.py --selftest
 ```
-
-### Add to Claude Code / Cursor (`mcp.json`)
 
 ```json
 {
@@ -32,19 +44,29 @@ python3 axivault_mcp.py --selftest
 
 ---
 
-## Included MCP Tools
+## Included Tools
 
-1. **`list_ai_compute_deals`** — Live stock & pricing (USD + CNY) for `$50`-quota Claude/GPT enterprise relay keys (`$6.90 / ¥50`), OpenRouter hard-capped API keys, ChatGPT Plus/Pro/Team seats, Claude Pro, Cursor Ultra, and instant digital engineering packs.
-2. **`estimate_coding_burn`** — Calculates realistic monthly Claude Sonnet/Opus & GPT-5 coding API cost vs relay quota savings.
-3. **`discover_x402_apis`** — Fetches live `x402` v2 manifest from `https://x402.yyfhub.space/.well-known/x402` (`POST /v1/evm-audit`, `POST /v1/brand-check`, `POST /v1/polymarket-arb`).
+### Local `axivault_mcp.py` (`stdio`, 100% Free)
+1. **`list_ai_compute_deals`** — Live stock & pricing (USD + CNY) for `$5` Trial API Keys, `$50`-quota Claude/GPT relay keys (`$6.90 / ¥50`), OpenRouter capped keys, and developer packs.
+2. **`estimate_coding_burn`** — Estimates monthly Claude Code / Cursor / GPT-5 token API spend vs relay quota savings.
+3. **`discover_x402_apis`** — Fetches live `x402` v2 manifest (`6` endpoints on Base `eip155:8453` USDC).
+4. **`preview_x402_sample`** — Runs live `$0` sample previews of any `x402.yyfhub.space` security or DeFi endpoint.
+
+### Remote `https://x402.yyfhub.space/mcp` (`streamable-http`, x402 Base USDC)
+1. **`evm_audit` (`$0.05 USDC`)** — Cancun EVM hex bytecode disassembler, 4-byte selector/signature resolver, EIP-1967 proxy slot extractor, and bounded ABI execution probes.
+2. **`ghsa_supply_chain_audit` (`$0.08 USDC`)** — Batch OSV + GitHub Security Advisories (GHSA) + Cargo/RustSec/npm/PyPI scanner enriched with FIRST.org EPSS 30-day exploitation probabilities (`PASS / WARN / BLOCK`).
+3. **`restaking_lrt_risk` (`$0.09 USDC`)** — EigenLayer, Symbiotic, Babylon & Liquid Restaking Token (`weETH`, `rsETH`, `ezETH`, `pufETH`, `rswETH`) AVS yield spread vs Lido `stETH` + 7-day TVL outflow shock alerts.
+4. **`pendle_pt_yield` (`$0.08 USDC`)** — Multi-chain Pendle V2 fixed-rate PT & YT implied yield carry scanner across Ethereum, Arbitrum, Base, and Sonic.
+5. **`polymarket_yield` (`$0.05 USDC`)** — Polymarket CLOB V2 parabolic-fee Dutch-Book arbitrage & near-certain settlement yield scanner.
+6. **`brand_check` (`$0.05 USDC`)** — Authoritative IANA RDAP + WHOIS + DoH domain availability, developer handles, and live USPTO TSDR trademark status.
 
 ---
 
 ## 中文简介
 
-零第三方依赖的 **Claude Code / Cursor MCP 插件**与开发者省钱算力检索工具：
+零第三方依赖的 **Claude Code / Cursor / T3 Code MCP 插件**（支持远程免安装 Streamable HTTP `https://x402.yyfhub.space/mcp` 与本地 Python `stdio`）：
 - 在线免费测算每月 Claude / GPT / Cursor Token 开销与一键生成 `CLAUDE.md`：[https://store.yyfhub.space/tools](https://store.yyfhub.space/tools)
-- 支持**微信扫码 / 支付宝 / 多链稳定币**直购 `$50` 官方等价额度聚合 API Key（仅 `¥50`）、ChatGPT Team 邮件席位、Claude Pro、Cursor Ultra 与白帽安全实战清单：[https://store.yyfhub.space](https://store.yyfhub.space)
+- 支持**微信扫码 / 支付宝 / 多链稳定币**直购 `$5` 体验 API Key、`¥50` 官方 `$50` 等价额度聚合 Key 与白帽安全实战清单：[https://store.yyfhub.space](https://store.yyfhub.space)
 
 ## License
 
