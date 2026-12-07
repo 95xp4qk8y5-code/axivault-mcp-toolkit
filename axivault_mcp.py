@@ -12,11 +12,12 @@ from typing import Any
 
 STORE_ORIGIN = "https://store.yyfhub.space"
 X402_ORIGIN = "https://x402.yyfhub.space"
-UA = "AxiVault-MCP/1.3 (+https://store.yyfhub.space)"
+UA = "AxiVault-MCP/1.4 (+https://store.yyfhub.space)"
 SAMPLE_ROUTES = (
     "evm-audit",
     "ghsa-supply-chain-audit",
     "restaking-lrt-risk",
+    "crosschain-bridge-risk",
     "pendle-pt-yield",
     "polymarket-yield",
     "brand-check",
@@ -134,14 +135,14 @@ TOOLS_SCHEMA = [
     {
         "name": "discover_x402_apis",
         "title": "Discover x402 DeFi Yield & Security APIs",
-        "description": "Returns the live x402 v2 manifest for 6 Base USDC endpoints covering Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, and USPTO/RDAP brand checks. Use this when discovering pay-per-call DeFi or security feeds.",
+        "description": "Returns the live x402 v2 manifest for 7 Base USDC endpoints covering LayerZero/Stargate/Across cross-chain bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, and USPTO/RDAP brand checks. Use this when discovering pay-per-call DeFi or security feeds.",
         "inputSchema": {"type": "object", "properties": {}},
         "annotations": {"title": "Discover x402 DeFi Yield & Security APIs", **_READONLY_ANNOTATIONS},
     },
     {
         "name": "preview_x402_sample",
         "title": "Run Free DeFi & Security Sample Preview",
-        "description": "Returns a free live sample JSON feed from any Axi x402 DeFi yield (Pendle, Polymarket, Restaking LRT) or security (EVM bytecode, GHSA+EPSS, RDAP brand) endpoint. Use this when previewing live market yields or vulnerability output at zero cost.",
+        "description": "Returns a free live sample JSON feed from any Axi x402 DeFi yield (Pendle, Polymarket, Restaking LRT, Cross-Chain Bridge Risk) or security (EVM bytecode, GHSA+EPSS, RDAP brand) endpoint. Use this when previewing live market yields, bridge fees, or vulnerability output at zero cost.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -173,7 +174,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}, "resources": {}, "prompts": {}},
-                "serverInfo": {"name": "axivault-mcp", "version": "1.3.0"},
+                "serverInfo": {"name": "axivault-mcp", "version": "1.4.0"},
             },
         }
     if method == "resources/list":

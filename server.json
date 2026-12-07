@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.95xp4qk8y5-code/axivault-mcp-toolkit",
   "title": "AxiVault & x402 Security/DeFi Intelligence MCP",
-  "description": "Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, restaking/Pendle/Polymarket & AI compute.",
-  "version": "1.3.0",
+  "description": "EVM bytecode audit, GHSA+EPSS gate, bridge/restaking/Pendle/Polymarket DeFi & AI compute.",
+  "version": "1.4.0",
   "websiteUrl": "https://x402.yyfhub.space/docs",
   "repository": {
     "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
