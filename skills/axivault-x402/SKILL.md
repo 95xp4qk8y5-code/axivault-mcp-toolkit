@@ -1,0 +1,19 @@
+---
+name: axivault-x402
+description: >-
+  Audit unverified EVM smart-contract hex bytecode, run GHSA/OSV/RustSec + FIRST.org EPSS supply-chain vulnerability gates, scan Pendle V2 PT/YT fixed yields, EigenLayer/Symbiotic LRT restaking risks, Polymarket arbitrage, RDAP/USPTO brand availability, and estimate LLM coding token burn via AxiVault MCP and x402.
+---
+
+# AxiVault & x402 Security / DeFi Intelligence Skill
+
+Use this skill when the user asks to:
+1. **Audit smart-contract hex bytecode** (`evm_audit` / `preview_x402_sample` with `endpoint="evm-audit"`): disassemble Cancun EVM bytecode, extract 4-byte selectors, EIP-1967 proxy storage slots, `DELEGATECALL`/`SELFDESTRUCT` sinks, and bounded ABI execution probes.
+2. **Gate package dependencies before CI/release** (`ghsa_supply_chain_audit`): batch-check npm, PyPI, and Cargo/RustSec versions against OSV + GitHub Security Advisories (GHSA) enriched with FIRST.org EPSS 30-day exploitation probability (`PASS / WARN / BLOCK`).
+3. **Evaluate DeFi fixed-income & restaking risk** (`pendle_pt_yield`, `restaking_lrt_risk`, `polymarket_yield`): inspect live Pendle V2 fixed-rate PT/YT spreads, EigenLayer/Symbiotic/LRT (`weETH`, `rsETH`, `ezETH`, `pufETH`, `rswETH`) yield spread vs `stETH` + 7d TVL outflow shocks, or Polymarket CLOB V2 settlement yield.
+4. **Verify naming & trademark availability** (`brand_check`): check IANA RDAP/WHOIS/DoH domains, GitHub/npm/PyPI handles, and USPTO TSDR trademarks.
+5. **Optimize AI coding token spend** (`estimate_coding_burn`, `list_ai_compute_deals`): compare monthly Claude/GPT/Gemini API token burn against capped relay quotas (`https://store.yyfhub.space/tools`).
+
+## Workflow
+
+1. **Always preview free first (`$0`)**: Call `preview_x402_sample` on the `axi-x402` remote MCP server (`https://x402.yyfhub.space/mcp`) or `GET https://x402.yyfhub.space/v1/<slug>/sample` to confirm live schema and health at zero cost.
+2. **Full custom queries (`$0.05–$0.09 Base USDC` via x402 v2)**: Send `POST https://x402.yyfhub.space/v1/<slug>` with an EIP-3009 Base USDC `PAYMENT-SIGNATURE` header. Input validation and engine execution run **before** facilitator settlement, so HTTP `400` / `5xx` responses never charge the caller.

@@ -1,6 +1,8 @@
 # AxiVault & x402 Security/DeFi Intelligence MCP (`io.github.95xp4qk8y5-code/axivault-mcp-toolkit`)
 
-Zero-dependency **Model Context Protocol (MCP)** server (local `stdio` + zero-install remote Streamable HTTP at `https://x402.yyfhub.space/mcp`) for Cancun EVM bytecode security auditing, GHSA/OSV/RustSec + FIRST.org EPSS supply-chain gating, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 fixed-rate PT/YT yield, Polymarket CLOB V2 arbitrage, RDAP/USPTO brand verification, and LLM coding API cost optimization.
+[![measured by brick.blue](https://brick.blue/api/v1/agents/f0d19420b4cb9e5e/badge.svg)](https://brick.blue/agent/f0d19420b4cb9e5e?ref=badge)
+
+Zero-dependency **Google Antigravity Plugin (`plugin.json` + `SKILL.md`) & Model Context Protocol (MCP)** server (local `stdio` + zero-install remote Streamable HTTP at `https://x402.yyfhub.space/mcp`) for Cancun EVM bytecode security auditing, GHSA/OSV/RustSec + FIRST.org EPSS supply-chain gating, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 fixed-rate PT/YT yield, Polymarket CLOB V2 arbitrage, RDAP/USPTO brand verification, and LLM coding API cost optimization.
 
 - ⚡ **Remote Streamable HTTP MCP**: `https://x402.yyfhub.space/mcp` (`tools/list` + `preview_x402_sample` free `$0`, custom x402 v2 Base USDC `$0.05–$0.09/call`, 98/100 `A+` on AgentGrade)
 - 📖 **x402 API Docs & Live Free Samples**: [https://x402.yyfhub.space/docs](https://x402.yyfhub.space/docs) · [Pricing](https://x402.yyfhub.space/pricing)
@@ -11,6 +13,12 @@ Zero-dependency **Model Context Protocol (MCP)** server (local `stdio` + zero-in
 ---
 
 ## Connect in 10 Seconds
+
+### Google Antigravity (`agy` CLI / Antigravity 2.0 Desktop & IDE)
+```bash
+agy plugin install https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit
+```
+Installs `plugin.json`, `mcp_config.json` (`axi-x402` remote Streamable HTTP MCP), and `skills/axivault-x402/SKILL.md` (`$0` live sample previews + pre-validated x402 workflows).
 
 ### Option A — Remote Streamable HTTP (`0` install)
 ```json

@@ -12,7 +12,7 @@ from typing import Any
 
 STORE_ORIGIN = "https://store.yyfhub.space"
 X402_ORIGIN = "https://x402.yyfhub.space"
-UA = "AxiVault-MCP/1.2 (+https://store.yyfhub.space)"
+UA = "AxiVault-MCP/1.3 (+https://store.yyfhub.space)"
 SAMPLE_ROUTES = (
     "evm-audit",
     "ghsa-supply-chain-audit",
@@ -173,7 +173,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}, "resources": {}, "prompts": {}},
-                "serverInfo": {"name": "axivault-mcp", "version": "1.2.0"},
+                "serverInfo": {"name": "axivault-mcp", "version": "1.3.0"},
             },
         }
     if method == "resources/list":
