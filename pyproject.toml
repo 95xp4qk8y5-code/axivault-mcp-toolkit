@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "1.5.0"
-description = "Zero-dependency MCP server for CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, EVM bytecode & GHSA+EPSS security audits, and LLM API cost calculation."
+version = "1.6.0"
+description = "Zero-dependency MCP server for EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, EVM bytecode & GHSA+EPSS security audits, and LLM API cost calculation."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
