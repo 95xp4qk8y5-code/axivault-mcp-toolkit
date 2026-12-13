@@ -4,19 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "1.6.0"
-description = "Zero-dependency MCP server for EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, EVM bytecode & GHSA+EPSS security audits, and LLM API cost calculation."
+version = "1.7.0"
+description = "Zero-dependency MCP server for RWA T-Bill & yield-bearing stablecoin basis/peg risk (BUIDL/USDY/syrupUSDC/sfrxUSD/sUSDe/sUSDS), EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, EVM bytecode & GHSA+EPSS security audits, and LLM API cost calculation."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "AxiVault Builder" }]
-keywords = ["mcp", "model-context-protocol", "x402", "defi", "pendle", "polymarket", "security", "evm"]
+keywords = ["mcp", "model-context-protocol", "x402", "defi", "rwa", "stablecoin", "pendle", "polymarket", "security", "evm"]
 dependencies = []
 
 [project.urls]
-Homepage = "https://x402.yyfhub.space/docs"
+Homepage = "https://x402.0xyyf.com/docs"
 Repository = "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit"
-Storefront = "https://store.yyfhub.space"
+Storefront = "https://store.0xyyf.com"
 
 [project.scripts]
 axivault-mcp = "axivault_mcp:main"
