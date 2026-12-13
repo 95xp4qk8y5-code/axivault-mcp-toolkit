@@ -12,8 +12,9 @@ from typing import Any
 
 STORE_ORIGIN = "https://store.0xyyf.com"
 X402_ORIGIN = "https://x402.0xyyf.com"
-UA = "AxiVault-MCP/1.7 (+https://store.0xyyf.com)"
+UA = "AxiVault-MCP/1.8 (+https://store.0xyyf.com)"
 SAMPLE_ROUTES = (
+    "eip7702-delegation-audit",
     "evm-audit",
     "ghsa-supply-chain-audit",
     "rwa-stablecoin-yield-peg",
@@ -138,14 +139,14 @@ TOOLS_SCHEMA = [
     {
         "name": "discover_x402_apis",
         "title": "Discover x402 DeFi Yield & Security APIs",
-        "description": "Returns the live x402 v2 manifest for 10 Base USDC endpoints covering RWA T-Bill & yield-bearing stablecoin basis/peg risk (BUIDL/USDY/syrupUSDC/sfrxUSD/sUSDe/sUSDS), EIP-4844/Celestia/EigenDA/Avail Rollup DA batch quotes, CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across cross-chain bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, and USPTO/RDAP brand checks. Use this when discovering pay-per-call DeFi or security feeds.",
+        "description": "Returns the live x402 v2 manifest for 11 Base USDC endpoints covering EIP-7702 smart-account delegation & sweeper drainer security gate, RWA T-Bill & yield-bearing stablecoin basis/peg risk (BUIDL/USDY/syrupUSDC/sfrxUSD/sUSDe/sUSDS), EIP-4844/Celestia/EigenDA/Avail Rollup DA batch quotes, CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across cross-chain bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, and USPTO/RDAP brand checks. Use this when discovering pay-per-call DeFi or security feeds.",
         "inputSchema": {"type": "object", "properties": {}},
         "annotations": {"title": "Discover x402 DeFi Yield & Security APIs", **_READONLY_ANNOTATIONS},
     },
     {
         "name": "preview_x402_sample",
         "title": "Run Free DeFi & Security Sample Preview",
-        "description": "Returns a free live sample JSON feed from any Axi x402 DeFi yield/execution/infra (RWA T-Bill & Yield-Bearing Stablecoin Basis/Peg Risk, Rollup EIP-4844 Blob & Celestia/EigenDA DA Cost, CoW Swap MEV & ERC-4337 Paymaster Gas, Pendle, Polymarket, Restaking LRT, Cross-Chain Bridge Risk) or security (EVM bytecode, GHSA+EPSS, RDAP brand) endpoint. Use this when previewing live market yields, T-Bill spreads, L2 blob DA fees, CoW Swap quotes, bridge fees, or vulnerability output at zero cost.",
+        "description": "Returns a free live sample JSON feed from any Axi x402 security (EIP-7702 Smart-Account Delegation & Sweeper Drainer Gate, Cancun EVM bytecode, GHSA+EPSS, RDAP brand) or DeFi yield/execution/infra (RWA T-Bill & Yield-Bearing Stablecoin Basis/Peg Risk, Rollup EIP-4844 Blob & Celestia/EigenDA DA Cost, CoW Swap MEV & ERC-4337 Paymaster Gas, Pendle, Polymarket, Restaking LRT, Cross-Chain Bridge Risk) endpoint. Use this when previewing live EIP-7702 delegation status, market yields, T-Bill spreads, L2 blob DA fees, CoW Swap quotes, or vulnerability output at zero cost.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -177,7 +178,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}, "resources": {}, "prompts": {}},
-                "serverInfo": {"name": "axivault-mcp", "version": "1.7.0"},
+                "serverInfo": {"name": "axivault-mcp", "version": "1.8.0"},
             },
         }
     if method == "resources/list":

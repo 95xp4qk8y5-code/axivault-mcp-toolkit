@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.95xp4qk8y5-code/axivault-mcp-toolkit",
   "title": "AxiVault & x402 Security/DeFi Intelligence MCP",
-  "description": "EVM bytecode audit, GHSA+EPSS gate, RWA T-Bill/sUSDe, Rollup DA & CoW MEV.",
-  "version": "1.7.0",
+  "description": "EIP-7702 & EVM bytecode audit, GHSA+EPSS gate, RWA T-Bill, Rollup DA & CoW MEV.",
+  "version": "1.8.0",
   "websiteUrl": "https://x402.0xyyf.com/docs",
   "repository": {
     "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
