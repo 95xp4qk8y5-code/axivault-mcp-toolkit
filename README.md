@@ -1,6 +1,6 @@
 # AxiVault & x402 Security/DeFi Intelligence MCP (`io.github.95xp4qk8y5-code/axivault-mcp-toolkit`)
 
-[![measured by brick.blue](https://brick.blue/api/v1/agents/f0d19420b4cb9e5e/badge.svg)](https://brick.blue/agent/f0d19420b4cb9e5e?ref=badge)
+[![measured by brick.blue](https://brick.blue/api/v1/agents/f0d19420b4cb9e5e/badge.svg)](https://brick.blue/agent/f0d19420b4cb9e5e?ref=badge) [![nohumans status](https://nohumans.directory/badge/c4b8c6bf-178.svg)](https://nohumans.directory/l/c4b8c6bf-178)
 
 Zero-dependency **Google Antigravity Plugin (`plugin.json` + `SKILL.md`) & Model Context Protocol (MCP)** server (local `stdio` + zero-install remote Streamable HTTP at `https://x402.0xyyf.com/mcp`) for Cancun EVM bytecode security auditing, GHSA/OSV/RustSec + FIRST.org EPSS supply-chain gating, tokenized US T-Bill RWA & yield-bearing stablecoin carry/peg risk (`BUIDL`, `USDY`, `syrupUSDC`, `sfrxUSD`, `sUSDe`, `sUSDS`), Ethereum EIP-4844/Pectra blob vs Celestia TIA PayForBlobs/EigenDA/Avail Rollup DA cost quotes, CoW Swap MEV-protected batch-auction quotes + Flashbots sandwich risk + ERC-4337 Bundler/Paymaster gas estimation, LayerZero V2/Stargate V2/Across cross-chain bridge risk & live intent relay fee quotes, EigenLayer/Symbiotic LRT restaking risk, Pendle V2 fixed-rate PT/YT yield, Polymarket CLOB V2 arbitrage, RDAP/USPTO brand verification, and LLM coding API cost optimization.
 
