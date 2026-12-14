@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "2.0.0"
-description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 12 live Base USDC DeFi/security feeds (GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
+version = "2.1.0"
+description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 13 live Base USDC DeFi/security feeds (Solana Sanctum/Jito LST peg arb, GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "AxiVault Security & Alpha Labs" }]
-keywords = ["mcp", "model-context-protocol", "x402", "eip-7702", "evm-security", "tool-poisoning", "gmx", "defi", "rwa", "pendle"]
+keywords = ["mcp", "model-context-protocol", "x402", "solana", "sanctum", "eip-7702", "evm-security", "tool-poisoning", "gmx", "defi"]
 dependencies = []
 
 [project.urls]
