@@ -4,21 +4,22 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "1.8.0"
-description = "Zero-dependency MCP server for EIP-7702 smart-account delegation & sweeper drainer security gate, RWA T-Bill & yield-bearing stablecoin basis/peg risk (BUIDL/USDY/syrupUSDC/sfrxUSD/sUSDe/sUSDS), EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap/Flashbots MEV & ERC-4337 Paymaster gas quotes, LayerZero/Stargate/Across bridge risk, Pendle PT/YT yield, EigenLayer/Symbiotic restaking risk, Polymarket CLOB arbitrage, EVM bytecode & GHSA+EPSS security audits, and LLM API cost calculation."
+version = "2.0.0"
+description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 12 live Base USDC DeFi/security feeds (GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "AxiVault Builder" }]
-keywords = ["mcp", "model-context-protocol", "x402", "eip-7702", "defi", "rwa", "stablecoin", "pendle", "security", "evm"]
+authors = [{ name = "AxiVault Security & Alpha Labs" }]
+keywords = ["mcp", "model-context-protocol", "x402", "eip-7702", "evm-security", "tool-poisoning", "gmx", "defi", "rwa", "pendle"]
 dependencies = []
 
 [project.urls]
 Homepage = "https://x402.0xyyf.com/docs"
 Repository = "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit"
-Storefront = "https://store.0xyyf.com"
+Tools = "https://store.0xyyf.com/tools"
 
 [project.scripts]
+axivault-mcp-toolkit = "axivault_mcp:main"
 axivault-mcp = "axivault_mcp:main"
 
 [tool.setuptools]
