@@ -1,16 +1,16 @@
-# <img src="https://x402.0xyyf.com/logo.svg" alt="AxiVault x402 Logo" width="36" height="36" valign="middle" /> AxiVault Web3, EVM & MCP Security + x402 / A2A DeFi Intelligence MCP (`v2.4.0`)
+# <img src="https://x402.0xyyf.com/logo.svg" alt="AxiVault x402 Logo" width="36" height="36" valign="middle" /> AxiVault Web3, EVM & MCP Security + x402 / A2A DeFi Intelligence MCP (`v2.5.0`)
 
-[![measured by brick.blue](https://brick.blue/api/v1/agents/f0d19420b4cb9e5e/badge.svg)](https://brick.blue/agent/f0d19420b4cb9e5e?ref=badge) [![nohumans status](https://nohumans.directory/badge/c4b8c6bf-178.svg)](https://nohumans.directory/l/c4b8c6bf-178) [![allagents verified](https://img.shields.io/badge/allagents.app-MCP_%C2%B7_A2A_%C2%B7_x402_%C2%B7_keeper_%E2%9C%93-0f766e)](https://allagents.app/agent/axi-security-supply-chain-defi-yield-x402-mcp) [![402index verified](https://img.shields.io/badge/402index.io-16%2F16_domain_verified-2563eb)](https://402index.io) [![x402blockchains listed](https://img.shields.io/badge/x402blockchains.com-verified_Base_USDC-7c3aed)](https://x402blockchains.com/ai-agents-apps/)
+[![measured by brick.blue](https://brick.blue/api/v1/agents/f0d19420b4cb9e5e/badge.svg)](https://brick.blue/agent/f0d19420b4cb9e5e?ref=badge) [![nohumans status](https://nohumans.directory/badge/c4b8c6bf-178.svg)](https://nohumans.directory/l/c4b8c6bf-178) [![allagents verified](https://img.shields.io/badge/allagents.app-MCP_%C2%B7_A2A_%C2%B7_x402_%C2%B7_keeper_%E2%9C%93-0f766e)](https://allagents.app/agent/axi-security-supply-chain-defi-yield-x402-mcp) [![402index verified](https://img.shields.io/badge/402index.io-17%2F17_domain_verified-2563eb)](https://402index.io) [![AIPayGen verified](https://aipaygen.com/x402/badge/x402.0xyyf.com.svg)](https://aipaygen.com/x402/service/x402.0xyyf.com) [![x402blockchains listed](https://img.shields.io/badge/x402blockchains.com-verified_Base_USDC-7c3aed)](https://x402blockchains.com/ai-agents-apps/)
 
-Zero-dependency **Python 3.10+ Model Context Protocol (MCP) server, A2A v1.0/0.3 JSON-RPC Agent (`https://x402.0xyyf.com/a2a`), OpenAI Codex Plugin (`.codex-plugin/plugin.json`), Cursor Skill (`.cursor/skills/axivault-x402/SKILL.md`), & Google Antigravity Plugin** combining **4 standalone local/keyless security engines** (`stdio`) with **16 remote Streamable-HTTP x402 v2 DeFi & Web3 intelligence APIs** (`https://x402.0xyyf.com/mcp`, flat `$0.05 Base USDC/call`, `98/100 A+` on AgentGrade, canonical project logo: [`https://x402.0xyyf.com/logo.svg`](https://x402.0xyyf.com/logo.svg) / [`logo.png`](https://x402.0xyyf.com/logo.png)):
+Zero-dependency **Python 3.10+ Model Context Protocol (MCP) server, A2A v1.0/0.3 JSON-RPC Agent (`https://x402.0xyyf.com/a2a`), Google Gemini CLI Extension (`gemini-extension.json`), OpenAI Codex Plugin (`.codex-plugin/plugin.json`), Cursor Skill (`.cursor/skills/axivault-x402/SKILL.md`), & Google Antigravity Plugin** combining **4 standalone local/keyless security engines** (`stdio`) with **17 remote Streamable-HTTP x402 v2 DeFi & Web3 intelligence APIs** (`https://x402.0xyyf.com/mcp`, flat `$0.05 Base USDC/call`, `98/100 A+` on AgentGrade, canonical project logo: [`https://x402.0xyyf.com/logo.svg`](https://x402.0xyyf.com/logo.svg) / [`logo.png`](https://x402.0xyyf.com/logo.png)):
 
 - 🛡️ **4 Standalone Local & Keyless Security Tools (`stdio`, `0` API keys, `$0` cost)**:
   1. `audit_evm_bytecode_local` — Pure-stdlib Cancun/Pectra EVM bytecode disassembler: detects 23-byte `0xef0100` EIP-7702 EOA delegations, extracts EIP-1967 proxy slots & 4-byte selectors, and flags `SELFDESTRUCT`, `DELEGATECALL`, `CALLCODE`, and `ORIGIN` sinks.
   2. `audit_mcp_tool_poisoning_local` — Offline MCP `tools/list` & `.jsonl` transcript security scanner: catches invisible zero-width/bidi Unicode, `<IMPORTANT>` prompt-injection overrides, `~/.ssh` / `.env` credential exfiltration sinks, and inline Base64 image context bloat.
   3. `audit_supply_chain_osv_epss_local` — Keyless OSV.dev + FIRST.org EPSS 30-day exploitability gate for `npm`, `PyPI`, `Cargo (crates.io)`, `Go`, and `Maven`.
   4. `preflight_x402_endpoint_local` — SSRF-safe HTTP 402 `PAYMENT-REQUIRED` v1/v2 quote & EIP-712 `payTo`/price/CAIP-2 verifier before any agent wallet authorizes USDC payment.
-- ⚡ **Remote Streamable-HTTP x402 MCP (`https://x402.0xyyf.com/mcp`) & Live A2A v1.0/0.3 Agent (`https://x402.0xyyf.com/a2a`)**: `16` live institutional DeFi & security feeds (flat `$0.05 Base USDC/call`, plus **100% free `$0` `preview_x402_sample` & A2A `SendMessage` live previews** across every engine).
-- 🛠️ **13 Free Browser-Local Developer & Web3 Tools**: [https://store.0xyyf.com/tools](https://store.0xyyf.com/tools) ([529 Overloaded & wire_api Failover Fixer](https://store.0xyyf.com/tools/claude-529-overloaded-failover-fixer) · [401 Auth & Org Disabled Fixer](https://store.0xyyf.com/tools/claude-cursor-401-auth-conflict-fixer) · [Cursor/Claude Region 403 BYOK Fixer](https://store.0xyyf.com/tools/cursor-claude-region-403-fixer) · [Claude/Codex 429 Rate Limit Fixer](https://store.0xyyf.com/tools/claude-codex-429-rate-limit-fixer) · [JSONL Base64 & MCP Poisoning Auditor](https://store.0xyyf.com/tools/claude-jsonl-session-auditor) · [MCP Token Bloat Auditor](https://store.0xyyf.com/tools/mcp-token-bloat-auditor) · [Claude Prompt Cache Diagnostic](https://store.0xyyf.com/tools/claude-prompt-cache-calculator) · [Rollup Blob DA Calculator](https://store.0xyyf.com/tools/rollup-blob-da-calculator) · [MEV Slippage Shield](https://store.0xyyf.com/tools/mev-slippage-shield))
+- ⚡ **Remote Streamable-HTTP x402 MCP (`https://x402.0xyyf.com/mcp`) & Live A2A v1.0/0.3 Agent (`https://x402.0xyyf.com/a2a`)**: `17` live institutional DeFi, BTCfi & security feeds (flat `$0.05 Base USDC/call`, plus **100% free `$0` `preview_x402_sample` & A2A `SendMessage` live previews** across every engine).
+- 🛠️ **14 Free Browser-Local Developer & Web3 Tools**: [https://store.0xyyf.com/tools](https://store.0xyyf.com/tools) ([MCP -32000 Connection Closed & OAuth Fixer](https://store.0xyyf.com/tools/claude-mcp-connection-closed-oauth-fixer) · [529 Overloaded & wire_api Failover Fixer](https://store.0xyyf.com/tools/claude-529-overloaded-failover-fixer) · [401 Auth & Org Disabled Fixer](https://store.0xyyf.com/tools/claude-cursor-401-auth-conflict-fixer) · [Cursor/Claude Region 403 BYOK Fixer](https://store.0xyyf.com/tools/cursor-claude-region-403-fixer) · [Claude/Codex 429 Rate Limit Fixer](https://store.0xyyf.com/tools/claude-codex-429-rate-limit-fixer) · [JSONL Base64 & MCP Poisoning Auditor](https://store.0xyyf.com/tools/claude-jsonl-session-auditor) · [MCP Token Bloat Auditor](https://store.0xyyf.com/tools/mcp-token-bloat-auditor) · [Claude Prompt Cache Diagnostic](https://store.0xyyf.com/tools/claude-prompt-cache-calculator) · [Rollup Blob DA Calculator](https://store.0xyyf.com/tools/rollup-blob-da-calculator) · [MEV Slippage Shield](https://store.0xyyf.com/tools/mev-slippage-shield))
 
 ---
 
@@ -48,7 +48,11 @@ uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-
 }
 ```
 
-### Option C — Cursor Skill, OpenAI Codex Plugin & Google Antigravity Plugin
+### Option C — Google Gemini CLI Extension, Cursor Skill, OpenAI Codex Plugin & Google Antigravity Plugin
+- **Google Gemini CLI (`gemini`)**:
+```bash
+gemini extensions install https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit
+```
 - **Cursor**: Copy `.cursor/skills/axivault-x402/SKILL.md` into your workspace or `~/.cursor/skills/`.
 - **OpenAI Codex**: Includes native `.codex-plugin/plugin.json`, `skills/axivault-x402/SKILL.md`, and `.mcp.json`.
 - **Google Antigravity (`agy`)**:
@@ -58,8 +62,9 @@ agy plugin install https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit
 
 ---
 
-## 16 Remote x402 v2 & A2A v1.0 Endpoints (`https://x402.0xyyf.com`, Flat `$0.05 USDC`, Free `/sample` on Every Route)
+## 17 Remote x402 v2 & A2A v1.0 Endpoints (`https://x402.0xyyf.com`, Flat `$0.05 USDC`, Free `/sample` on Every Route)
 
+- **`btcfi_crypto_price_peg` (`$0.05 USDC`)** — Live dual-oracle USD crypto token prices (`BTC`, `ETH`, `SOL`, `BNB`, `XRP`, `SUI`, `LINK`, `AAVE`, `PENDLE`, `ENA`, `HYPE`) with Coinbase + DeFiLlama cross-venue spread sanity, plus Lombard `LBTC`, `cbBTC`, `WBTC`, `tBTC`, `SolvBTC`, `uniBTC` & `pumpBTC` peg deviations in bps and `$7.2B+` institutional BTCfi yield vaults.
 0. **`erc8004_agent_trust_audit` (`$0.05 USDC`)** — Live on-chain ERC-8004 `IdentityRegistry` (`0x8004A169...`) & `ReputationRegistry` (`0x8004BAa1...`) auditor across Base, Ethereum, Arbitrum, Optimism & Polygon: verifies Agent NFT ownership, `tokenURI`, EIP-1967 implementation, reviewer scores, operator EIP-7702 state, and cryptographic `x402 payTo` match.
 
 1. **`dex_clmm_lp_il_yield` (`$0.05 USDC`)** — Live organic swap-fee APY vs token-emission dilution, annualized impermanent-loss (IL) estimates, and net IL-adjusted LP carry across Balancer V2/V3, Curve, Uniswap V3/V4, Aerodrome Slipstream, Velodrome, Fluid DEX, Raydium CLMM, Orca Whirlpool, and Meteora DLMM (`$2.9B+` TVL across `486+` pools).
