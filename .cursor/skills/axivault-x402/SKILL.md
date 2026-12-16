@@ -1,10 +1,10 @@
 ---
 name: axivault-x402
 description: >-
-  Run local zero-dependency Cancun/Pectra EVM & EIP-7702 bytecode disassembly, local MCP tool-poisoning & JSONL Base64 token-bloat scans, keyless OSV.dev + FIRST.org EPSS supply-chain vulnerability gates, SSRF-safe x402 HTTP 402 preflight verification, and 15 live x402 v2 DeFi & Web3 intelligence feeds (Balancer/Curve/Uniswap/Aerodrome/Raydium/Meteora DEX CLMM organic swap-fee vs impermanent-loss scanner, SparkLend/Kamino/Fluid/Euler/Morpho/Aave/Venus lending utilization-kink & borrow-supply carry arbitrage, Solana Sanctum/Jito/Marinade LST peg & epoch-unstake arbitrage, GMX V2 Arbitrum/Avalanche perp funding & basis carry, EIP-7702 smart-account delegation gate, RWA US T-Bill & stablecoin carry/peg risk, Ethereum EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap MEV & ERC-4337 Paymaster gas, LayerZero/Across bridge risk, Pendle V2 PT/YT yield, EigenLayer/Symbiotic LRT restaking risk, Polymarket CLOB arbitrage, and RDAP/USPTO brand availability).
+  Run local zero-dependency Cancun/Pectra EVM & EIP-7702 bytecode disassembly, local MCP tool-poisoning & JSONL Base64 token-bloat scans, keyless OSV.dev + FIRST.org EPSS supply-chain vulnerability gates, SSRF-safe x402 HTTP 402 preflight verification, and 16 live x402 v2 & A2A v1.0 DeFi & Web3 intelligence feeds (ERC-8004 on-chain agent identity & reputation auditor, Balancer/Curve/Uniswap/Aerodrome/Raydium/Meteora DEX CLMM organic swap-fee vs impermanent-loss scanner, SparkLend/Kamino/Fluid/Euler/Morpho/Aave/Venus lending utilization-kink & borrow-supply carry arbitrage, Solana Sanctum/Jito/Marinade LST peg & epoch-unstake arbitrage, GMX V2 Arbitrum/Avalanche perp funding & basis carry, EIP-7702 smart-account delegation gate, RWA US T-Bill & stablecoin carry/peg risk, Ethereum EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap MEV & ERC-4337 Paymaster gas, LayerZero/Across bridge risk, Pendle V2 PT/YT yield, EigenLayer/Symbiotic LRT restaking risk, Polymarket CLOB arbitrage, and RDAP/USPTO brand availability).
 ---
 
-# AxiVault Web3, EVM & MCP Security + x402 DeFi Intelligence Skill (`v2.3.0`)
+# AxiVault Web3, EVM & MCP Security + x402 / A2A DeFi Intelligence Skill (`v2.4.0`)
 
 Use this skill in **Cursor (`.cursor/skills/axivault-x402/SKILL.md`)**, **OpenAI Codex**, **Claude Code**, or **Google Antigravity** when the user asks to:
 
@@ -20,4 +20,4 @@ Use this skill in **Cursor (`.cursor/skills/axivault-x402/SKILL.md`)**, **OpenAI
 ## Workflow
 
 1. **Run local auditors or free live previews first (`$0`)**: Run `uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit` (`stdio`) or call `preview_x402_sample` on `https://x402.0xyyf.com/mcp` (`GET https://x402.0xyyf.com/v1/<slug>/sample`).
-2. **Full custom queries (`$0.05–$0.09 Base USDC` via x402 v2)**: Send `POST https://x402.0xyyf.com/v1/<slug>` with an EIP-3009 Base USDC `PAYMENT-SIGNATURE` header (input validation and engine execution run before settlement, so HTTP `400`/`5xx` never charges the caller).
+2. **Full custom queries (`$0.05 Base USDC` flat via x402 v2)**: Send `POST https://x402.0xyyf.com/v1/<slug>` with an EIP-3009 Base USDC `PAYMENT-SIGNATURE` header (input validation and engine execution run before settlement, so HTTP `400`/`5xx` never charges the caller).

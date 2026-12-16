@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "2.3.0"
-description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 15 live Base USDC DeFi/security feeds (Balancer/Curve/Uniswap/Aerodrome/Raydium DEX CLMM fee-vs-IL scanner, SparkLend/Kamino/Morpho/Aave lending kink & carry arb, Solana Sanctum/Jito LST peg arb, GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
+version = "2.4.0"
+description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server & A2A v1.0 agent: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 16 live Base USDC ($0.05) DeFi/security feeds (ERC-8004 agent identity & reputation auditor, Balancer/Curve/Uniswap/Aerodrome/Raydium DEX CLMM fee-vs-IL scanner, SparkLend/Kamino/Morpho/Aave lending kink arb, Solana Sanctum/Jito LST peg arb, GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
