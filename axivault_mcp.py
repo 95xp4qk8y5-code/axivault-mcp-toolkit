@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AxiVault Zero-Dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP Server (v2.5.0).
+AxiVault Zero-Dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP Server (v2.6.0).
 
 Pure Python 3.10+ standard library (`0` third-party dependencies, `0` API keys):
   1. Local Cancun/Pectra EVM Bytecode & EIP-7702 Delegation Disassembler (`audit_evm_bytecode_local`)
@@ -24,9 +24,10 @@ from typing import Any
 
 X402_ORIGIN = "https://x402.0xyyf.com"
 TOOLS_HUB_URL = "https://store.0xyyf.com/tools"
-UA = "AxiVault-MCP/2.5 (+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)"
+UA = "AxiVault-MCP/2.6 (+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)"
 
 SAMPLE_ROUTES = (
+    "cdp-stability-pool-yield",
     "btcfi-crypto-price-peg",
     "erc8004-agent-trust-audit",
     "dex-clmm-lp-il-yield",
@@ -486,7 +487,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}, "resources": {}, "prompts": {}},
-                "serverInfo": {"name": "axivault-mcp-toolkit", "version": "2.5.0"},
+                "serverInfo": {"name": "axivault-mcp-toolkit", "version": "2.6.0"},
             },
         }
     if method == "resources/list":
@@ -544,16 +545,18 @@ def main() -> int:
         dex_feed = tool_preview_x402_sample("dex-clmm-lp-il-yield")
         erc8004_feed = tool_preview_x402_sample("erc8004-agent-trust-audit")
         btcfi_feed = tool_preview_x402_sample("btcfi-crypto-price-peg")
+        cdp_feed = tool_preview_x402_sample("cdp-stability-pool-yield")
         assert evm["verdict"] == "HIGH_RISK_DESTRUCTIVE_OR_PROXY_SINKS"
         assert mcp_scan["verdict"] == "BLOCK_TOOL_POISONING_DETECTED"
         assert pf["is_valid_x402_challenge"] is True
         assert dex_feed["data"].get("ok") is True
         assert erc8004_feed["data"].get("ok") is True
         assert btcfi_feed["data"].get("ok") is True
+        assert cdp_feed["data"].get("ok") is True
         print(
-            f"SELFTEST_OK v2.5.0 | local_evm={evm['verdict']} | local_poison={mcp_scan['verdict']} "
+            f"SELFTEST_OK v2.6.0 | local_evm={evm['verdict']} | local_poison={mcp_scan['verdict']} "
             f"| x402_402={pf['price_usdc']} USDC | erc8004={erc8004_feed['data']['trust_assessment']['trust_gate_verdict']} "
-            f"| btc=${btcfi_feed['data']['btc_reference_mid_usd']}"
+            f"| btc=${btcfi_feed['data']['btc_reference_mid_usd']} | cdp_tracked={cdp_feed['data']['universe_summary']['cdp_stablecoins_tracked']}"
         )
         return 0
 

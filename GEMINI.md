@@ -1,11 +1,12 @@
-# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v2.5.0`)
+# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v2.6.0`)
 
 You have access to the `axivault` Streamable-HTTP MCP server (`https://x402.0xyyf.com/mcp`) and optional local zero-dependency CLI (`uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit`).
 
 ## Recommended Workflow
 1. **Free Live Sample Previews (`$0.00`, Zero API Keys)**:
    - Call `preview_x402_sample` (or `GET https://x402.0xyyf.com/v1/<slug>/sample`) to inspect live market & security snapshots before any paid execution.
-2. **17 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+2. **18 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+   - `cdp_stability_pool_yield`: Liquity V2 `BOLD`/`LUSD`, Resupply `reUSD`/`sreUSD`, Curve `scrvUSD`, Sky `sUSDS`, Aave `sGHO`, Frax `sfrxUSD` & Gearbox V3 stability-pool APYs and hard-redemption peg arbitrage in bps.
    - `btcfi_crypto_price_peg`: Dual-oracle USD crypto token prices (`BTC`, `ETH`, `SOL`, `BNB`, `SUI`, `LINK`, `AAVE`, `HYPE`) + Lombard `LBTC`, `cbBTC`, `WBTC`, `tBTC`, `SolvBTC`, `uniBTC` peg spreads in bps & `$7B+` BTCfi yield vaults.
    - `erc8004_agent_trust_audit`: On-chain ERC-8004 `IdentityRegistry` & `ReputationRegistry` auditor + cryptographic `x402 payTo` match across 5 EVM mainnets.
    - `dex_clmm_lp_il_yield`, `defi_lending_kink_arb`, `solana_lst_peg_arb`, `gmx_perp_funding_gm_yield`, `eip7702_delegation_audit`, `evm_audit`, `ghsa_supply_chain_audit`, `rwa_stablecoin_yield_peg`, `mev_intent_quote`, `rollup_da_blob_cost`, `restaking_lrt_risk`, `crosschain_bridge_risk`, `pendle_pt_yield`, `polymarket_yield`, `brand_check`.

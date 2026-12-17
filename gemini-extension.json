@@ -1,7 +1,7 @@
 {
   "name": "axivault-mcp-toolkit",
-  "version": "2.5.0",
-  "description": "Zero-dependency EVM/EIP-7702 bytecode & MCP tool-poisoning security auditors, keyless OSV+EPSS supply-chain gate, and 17 live x402 Base USDC ($0.05) crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds with free sample previews.",
+  "version": "2.6.0",
+  "description": "Zero-dependency EVM/EIP-7702 bytecode & MCP tool-poisoning security auditors, keyless OSV+EPSS supply-chain gate, and 18 live x402 Base USDC ($0.05) Liquity BOLD/Resupply CDP, crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds with free sample previews.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "axivault": {

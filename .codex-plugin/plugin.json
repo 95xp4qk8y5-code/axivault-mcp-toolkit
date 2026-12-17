@@ -1,7 +1,7 @@
 {
   "name": "axivault-mcp-toolkit",
-  "version": "2.5.0",
-  "description": "Zero-dependency Web3, EVM & MCP security auditors (Cancun/Pectra bytecode & EIP-7702 disassembler, MCP tool-poisoning & JSONL Base64 scanner, keyless OSV+EPSS supply-chain gate, SSRF-safe x402 preflight) plus 17 live x402 & A2A v1.0 crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds.",
+  "version": "2.6.0",
+  "description": "Zero-dependency Web3, EVM & MCP security auditors (Cancun/Pectra bytecode & EIP-7702 disassembler, MCP tool-poisoning & JSONL Base64 scanner, keyless OSV+EPSS supply-chain gate, SSRF-safe x402 preflight) plus 18 live x402 & A2A v1.0 Liquity BOLD/Resupply CDP, crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds.",
   "author": {
     "name": "AxiVault Security & Alpha Labs",
     "url": "https://github.com/95xp4qk8y5-code"
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "AxiVault Security & DeFi MCP",
     "shortDescription": "Audit EVM/EIP-7702 bytecode, MCP tool poisoning, OSV+EPSS packages, and x402 DeFi feeds",
-    "longDescription": "AxiVault provides four zero-dependency local security tools (Cancun/Pectra EVM bytecode and EIP-7702 delegation disassembler, offline MCP tool-poisoning and JSONL Base64 bloat scanner, keyless OSV.dev + FIRST.org EPSS vulnerability gate, and SSRF-safe HTTP 402 preflight inspector) alongside 17 live Streamable-HTTP x402 & A2A v1.0 crypto price, BTCfi (LBTC/cbBTC/SolvBTC/WBTC), ERC-8004 & DeFi intelligence feeds ($0.05 Base USDC) with free live sample previews.",
+    "longDescription": "AxiVault provides four zero-dependency local security tools (Cancun/Pectra EVM bytecode and EIP-7702 delegation disassembler, offline MCP tool-poisoning and JSONL Base64 bloat scanner, keyless OSV.dev + FIRST.org EPSS vulnerability gate, and SSRF-safe HTTP 402 preflight inspector) alongside 18 live Streamable-HTTP x402 & A2A v1.0 Liquity BOLD/Resupply CDP, crypto price, BTCfi (LBTC/cbBTC/SolvBTC/WBTC), ERC-8004 & DeFi intelligence feeds ($0.05 Base USDC) with free live sample previews.",
     "developerName": "95xp4qk8y5-code",
     "category": "Developer Tools",
     "capabilities": [

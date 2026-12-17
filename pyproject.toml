@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "2.5.0"
-description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server, A2A v1.0 agent & Gemini CLI extension: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 17 live Base USDC ($0.05) DeFi/security feeds (Crypto spot price & BTCfi LBTC/cbBTC/SolvBTC/WBTC peg arb, ERC-8004 agent identity auditor, DEX CLMM fee-vs-IL, SparkLend/Kamino/Morpho/Aave lending kink arb, Solana LST peg arb, GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
+version = "2.6.0"
+description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server, A2A v1.0 agent & Gemini CLI extension: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 18 live Base USDC ($0.05) DeFi/security feeds (Liquity V2 BOLD & Resupply reUSD/crvUSD/sUSDS/Gearbox CDP stability-pool arb, Crypto spot price & BTCfi LBTC/cbBTC/SolvBTC/WBTC peg arb, ERC-8004 agent identity auditor, DEX CLMM fee-vs-IL, SparkLend/Kamino/Morpho/Aave lending kink arb, Solana LST peg arb, GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
