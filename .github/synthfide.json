@@ -1,0 +1,8 @@
+{
+  "servers": [
+    "io.github.95xp4qk8y5-code/axivault-mcp-toolkit"
+  ],
+  "agents": [
+    "https://x402.0xyyf.com/.well-known/agent-card.json"
+  ]
+}

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AxiVault Zero-Dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP Server (v2.6.0).
+AxiVault Zero-Dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP Server (v2.7.0).
 
 Pure Python 3.10+ standard library (`0` third-party dependencies, `0` API keys):
   1. Local Cancun/Pectra EVM Bytecode & EIP-7702 Delegation Disassembler (`audit_evm_bytecode_local`)
@@ -24,9 +24,10 @@ from typing import Any
 
 X402_ORIGIN = "https://x402.0xyyf.com"
 TOOLS_HUB_URL = "https://store.0xyyf.com/tools"
-UA = "AxiVault-MCP/2.6 (+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)"
+UA = "AxiVault-MCP/2.7 (+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)"
 
 SAMPLE_ROUTES = (
+    "erc8183-escrow-counterparty-audit",
     "cdp-stability-pool-yield",
     "btcfi-crypto-price-peg",
     "erc8004-agent-trust-audit",
@@ -447,15 +448,15 @@ TOOLS_SCHEMA = [
     },
     {
         "name": "discover_x402_apis",
-        "title": "Discover 16 Live x402 DeFi Yield & Security APIs",
-        "description": "Returns the live x402 v2 manifest for 16 Base USDC ($0.05/call) endpoints covering ERC-8004 on-chain agent identity & reputation verification, Balancer/Curve/Uniswap/Aerodrome/Raydium/Meteora DEX CLMM organic swap-fee vs impermanent-loss scanner, SparkLend/Kamino/Morpho/Aave lending kink & carry arb, Solana Sanctum/Jito LST NAV arb, GMX V2 perp funding & basis carry, EIP-7702 smart-account delegation gate, RWA T-Bill & stablecoin carry/peg risk, EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap MEV & ERC-4337 Paymaster gas, LayerZero/Across bridge risk, Pendle PT/YT, EigenLayer/Symbiotic LRT risk, Polymarket CLOB arbitrage, EVM bytecode audit, GHSA+EPSS gate, and RDAP/USPTO brand checks.",
+        "title": "Discover 19 Live x402 DeFi Yield & Security APIs",
+        "description": "Returns the live x402 v2 manifest for 19 Base USDC ($0.05/call) endpoints covering ERC-8183 agentic job-escrow & EIP-1967 proxy upgrade-rug verification, Liquity V2 BOLD/Resupply CDP stability-pool arb, BTCfi & crypto spot prices, ERC-8004 on-chain agent identity & reputation verification, Balancer/Curve/Uniswap/Aerodrome/Raydium/Meteora DEX CLMM organic swap-fee vs impermanent-loss scanner, SparkLend/Kamino/Morpho/Aave lending kink & carry arb, Solana Sanctum/Jito LST NAV arb, GMX V2 perp funding & basis carry, EIP-7702 smart-account delegation gate, RWA T-Bill & stablecoin carry/peg risk, EIP-4844/Celestia/EigenDA Rollup DA quotes, CoW Swap MEV & ERC-4337 Paymaster gas, LayerZero/Across bridge risk, Pendle PT/YT, EigenLayer/Symbiotic LRT risk, Polymarket CLOB arbitrage, EVM bytecode audit, GHSA+EPSS gate, and RDAP/USPTO brand checks.",
         "inputSchema": {"type": "object", "properties": {}},
         "annotations": {"title": "Discover x402 DeFi & Security APIs", **_REMOTE_ANNOTATIONS},
     },
     {
         "name": "preview_x402_sample",
         "title": "Run Free Live DeFi & Security Intelligence Sample",
-        "description": "Returns a free ($0) live JSON intelligence sample from any of the 16 Axi x402 DeFi or Web3 security engines (ERC-8004 agent trust & payTo binding auditor, DEX CLMM fee-vs-IL scanner, DeFi lending kink arb, Solana LST peg arb, GMX V2 perp funding carry, EIP-7702 delegation gate, RWA T-Bill stablecoin peg, Rollup Blob DA cost, CoW Swap MEV, Restaking LRT, Cross-Chain Bridge Risk, Pendle PT/YT, Polymarket CLOB, EVM Audit, GHSA+EPSS, Brand Check).",
+        "description": "Returns a free ($0) live JSON intelligence sample from any of the 19 Axi x402 DeFi or Web3 security engines (ERC-8183 escrow & proxy upgrade-rug auditor, CDP stability-pool arb, BTCfi & crypto spot price, ERC-8004 agent trust & payTo binding auditor, DEX CLMM fee-vs-IL scanner, DeFi lending kink arb, Solana LST peg arb, GMX V2 perp funding carry, EIP-7702 delegation gate, RWA T-Bill stablecoin peg, Rollup Blob DA cost, CoW Swap MEV, Restaking LRT, Cross-Chain Bridge Risk, Pendle PT/YT, Polymarket CLOB, EVM Audit, GHSA+EPSS, Brand Check).",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -487,7 +488,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}, "resources": {}, "prompts": {}},
-                "serverInfo": {"name": "axivault-mcp-toolkit", "version": "2.6.0"},
+                "serverInfo": {"name": "axivault-mcp-toolkit", "version": "2.7.0"},
             },
         }
     if method == "resources/list":
@@ -546,6 +547,7 @@ def main() -> int:
         erc8004_feed = tool_preview_x402_sample("erc8004-agent-trust-audit")
         btcfi_feed = tool_preview_x402_sample("btcfi-crypto-price-peg")
         cdp_feed = tool_preview_x402_sample("cdp-stability-pool-yield")
+        erc8183_feed = tool_preview_x402_sample("erc8183-escrow-counterparty-audit")
         assert evm["verdict"] == "HIGH_RISK_DESTRUCTIVE_OR_PROXY_SINKS"
         assert mcp_scan["verdict"] == "BLOCK_TOOL_POISONING_DETECTED"
         assert pf["is_valid_x402_challenge"] is True
@@ -553,9 +555,11 @@ def main() -> int:
         assert erc8004_feed["data"].get("ok") is True
         assert btcfi_feed["data"].get("ok") is True
         assert cdp_feed["data"].get("ok") is True
+        assert erc8183_feed["data"].get("ok") is True
         print(
-            f"SELFTEST_OK v2.6.0 | local_evm={evm['verdict']} | local_poison={mcp_scan['verdict']} "
+            f"SELFTEST_OK v2.7.0 | local_evm={evm['verdict']} | local_poison={mcp_scan['verdict']} "
             f"| x402_402={pf['price_usdc']} USDC | erc8004={erc8004_feed['data']['trust_assessment']['trust_gate_verdict']} "
+            f"| erc8183={erc8183_feed['data']['risk_assessment']['escrow_gate_verdict']} "
             f"| btc=${btcfi_feed['data']['btc_reference_mid_usd']} | cdp_tracked={cdp_feed['data']['universe_summary']['cdp_stablecoins_tracked']}"
         )
         return 0

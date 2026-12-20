@@ -1,11 +1,12 @@
-# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v2.6.0`)
+# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v2.7.0`)
 
 You have access to the `axivault` Streamable-HTTP MCP server (`https://x402.0xyyf.com/mcp`) and optional local zero-dependency CLI (`uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit`).
 
 ## Recommended Workflow
 1. **Free Live Sample Previews (`$0.00`, Zero API Keys)**:
    - Call `preview_x402_sample` (or `GET https://x402.0xyyf.com/v1/<slug>/sample`) to inspect live market & security snapshots before any paid execution.
-2. **18 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+2. **19 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+   - `erc8183_escrow_counterparty_audit`: Live on-chain ERC-8183 agentic job-escrow bytecode disassembly, EIP-1967 proxy single-EOA vs Safe/Timelock upgrade-rug detection, client/evaluator self-dealing collusion checks, EIP-7702 sweeper check & USDC budget solvency across 5 EVM mainnets.
    - `cdp_stability_pool_yield`: Liquity V2 `BOLD`/`LUSD`, Resupply `reUSD`/`sreUSD`, Curve `scrvUSD`, Sky `sUSDS`, Aave `sGHO`, Frax `sfrxUSD` & Gearbox V3 stability-pool APYs and hard-redemption peg arbitrage in bps.
    - `btcfi_crypto_price_peg`: Dual-oracle USD crypto token prices (`BTC`, `ETH`, `SOL`, `BNB`, `SUI`, `LINK`, `AAVE`, `HYPE`) + Lombard `LBTC`, `cbBTC`, `WBTC`, `tBTC`, `SolvBTC`, `uniBTC` peg spreads in bps & `$7B+` BTCfi yield vaults.
    - `erc8004_agent_trust_audit`: On-chain ERC-8004 `IdentityRegistry` & `ReputationRegistry` auditor + cryptographic `x402 payTo` match across 5 EVM mainnets.
