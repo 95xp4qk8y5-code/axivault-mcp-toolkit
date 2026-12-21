@@ -1,11 +1,12 @@
-# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v2.8.0`)
+# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v2.9.0`)
 
 You have access to the `axivault` Streamable-HTTP MCP server (`https://x402.0xyyf.com/mcp`) and optional local zero-dependency CLI (`uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit`).
 
 ## Recommended Workflow
 1. **Free Live Sample Previews (`$0.00`, Zero API Keys)**:
    - Call `preview_x402_sample` (or `GET https://x402.0xyyf.com/v1/<slug>/sample`) to inspect live market & security snapshots before any paid execution.
-2. **20 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+2. **21 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+   - `erc7579_smart_account_module_audit`: Live on-chain ERC-7579 modular smart account (ZeroDev Kernel v3, Rhinestone Safe7579, Biconomy Nexus) & ERC-7710/ERC-7715 session-key module type, DelegateCall mode, `executeFromExecutor` & upgrade-rug audit across 5 EVM mainnets.
    - `erc4626_vault_inflation_audit`: Live on-chain ERC-4626 tokenized vault virtual-shares decimals offset, zero-share donation inflation-attack checks, `previewDeposit->previewRedeem` round-trip exit-fee simulation in bps, and EIP-1967 proxy Safe/Timelock governance audit across 5 EVM mainnets.
    - `erc8183_escrow_counterparty_audit`: Live on-chain ERC-8183 agentic job-escrow bytecode disassembly, EIP-1967 proxy single-EOA vs Safe/Timelock upgrade-rug detection, client/evaluator self-dealing collusion checks, EIP-7702 sweeper check & USDC budget solvency across 5 EVM mainnets.
    - `cdp_stability_pool_yield`: Liquity V2 `BOLD`/`LUSD`, Resupply `reUSD`/`sreUSD`, Curve `scrvUSD`, Sky `sUSDS`, Aave `sGHO`, Frax `sfrxUSD` & Gearbox V3 stability-pool APYs and hard-redemption peg arbitrage in bps.

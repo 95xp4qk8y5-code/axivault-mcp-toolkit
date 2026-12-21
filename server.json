@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.95xp4qk8y5-code/axivault-mcp-toolkit",
   "title": "AxiVault Web3, EVM & MCP Security + x402 DeFi MCP",
-  "description": "Local EVM/EIP-7702 & MCP poisoning auditors, OSV+EPSS gate, x402 preflight & 20 DeFi/security APIs.",
-  "version": "2.8.0",
+  "description": "Local EVM/EIP-7702 & MCP poisoning auditors, OSV+EPSS gate, x402 preflight & 21 DeFi/security APIs.",
+  "version": "2.9.0",
   "websiteUrl": "https://x402.0xyyf.com/docs",
   "repository": {
     "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",

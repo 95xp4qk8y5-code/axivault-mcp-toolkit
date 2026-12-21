@@ -1,7 +1,7 @@
 {
   "name": "axivault-mcp-toolkit",
-  "version": "2.8.0",
-  "description": "Zero-dependency Web3, EVM & MCP security auditors (Cancun/Pectra bytecode & EIP-7702 disassembler, MCP tool-poisoning & JSONL Base64 scanner, keyless OSV+EPSS supply-chain gate, SSRF-safe x402 preflight) plus 20 live x402 & signed A2A v1.0 ERC-4626 vault inflation, ERC-8183 escrow, Liquity BOLD/Resupply CDP, crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds.",
+  "version": "2.9.0",
+  "description": "Zero-dependency Web3, EVM & MCP security auditors (Cancun/Pectra bytecode & EIP-7702 disassembler, MCP tool-poisoning & JSONL Base64 scanner, keyless OSV+EPSS supply-chain gate, SSRF-safe x402 preflight) plus 21 live x402 & signed A2A v1.0 ERC-7579 smart account module, ERC-4626 vault inflation, ERC-8183 escrow, Liquity BOLD/Resupply CDP, crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds.",
   "author": {
     "name": "AxiVault Security & Alpha Labs",
     "url": "https://github.com/95xp4qk8y5-code"
