@@ -1,6 +1,6 @@
 {
   "name": "axivault-mcp-toolkit",
-  "description": "Zero-dependency EVM/EIP-7702 bytecode & MCP tool-poisoning security auditors, keyless OSV+EPSS supply-chain gate, and 23 live x402 & signed A2A v1.0 DeFi/security APIs.",
+  "description": "5 keyless EVM/EIP-7702/ERC-7802, OpenZeppelin Timelock & MCP tool-poisoning security auditors, OSV+EPSS supply-chain gate, and 24 live x402 & signed A2A v1.0 DeFi/security APIs.",
   "author": {
     "name": "AxiVault Builder",
     "url": "https://github.com/95xp4qk8y5-code"
@@ -8,7 +8,7 @@
   "homepage": "https://x402.0xyyf.com/docs",
   "repository": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
   "license": "MIT",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "icon": "https://x402.0xyyf.com/logo.png",
   "interface": {
     "displayName": "AxiVault Security & DeFi MCP",

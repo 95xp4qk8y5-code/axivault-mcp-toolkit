@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "3.1.0"
-description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server, ES256/EdDSA-signed A2A v1.0 agent & Gemini CLI extension: local Cancun/Pectra EVM & EIP-7702 bytecode disassembler, local MCP tool-poisoning scanner, keyless OSV+EPSS supply-chain gate, x402 payment preflight inspector, and 23 live Base USDC ($0.05) DeFi/security feeds (Ethereum Pectra EIP-7251 MaxEB validator consolidation & EIP-7002 triggerable exit auditor, ERC-7683 cross-chain intent settler, UniswapX reactor, Permit2 witness & ERC-7821 batch-executor auditor, ERC-7579 modular smart account & ERC-7715 session-key module drain auditor, ERC-4626 tokenized vault inflation-attack & redemption-haircut auditor, ERC-8183 agentic job-escrow & EIP-1967 proxy upgrade-rug auditor, Liquity V2 BOLD & Resupply CDP stability-pool arb, Crypto spot price & BTCfi LBTC/cbBTC/SolvBTC/WBTC peg arb, ERC-8004 agent identity auditor, DEX CLMM fee-vs-IL, SparkLend/Kamino/Morpho/Aave lending kink arb, Solana LST peg arb, GMX V2 perp funding, RWA T-Bill, Rollup DA, CoW Swap MEV, Pendle, LRT, Bridges)."
+version = "3.2.0"
+description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server, Claude Code Plugin, Codex Plugin, ES256/EdDSA-signed A2A v1.0 agent & Gemini CLI extension: 5 keyless local/RPC security tools (Cancun/Pectra EVM & EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS supply-chain gate, ERC-7802 crosschainMint & OpenZeppelin TimelockController auditor, x402 payment preflight inspector) and 24 live Base USDC ($0.05) DeFi/security feeds."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

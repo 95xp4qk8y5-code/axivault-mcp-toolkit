@@ -1,0 +1,25 @@
+{
+  "name": "axivault-mcp-toolkit",
+  "version": "3.2.0",
+  "description": "Zero-dependency Web3, EVM & MCP security toolkit: 5 keyless local/RPC auditors (Cancun/Pectra EVM & EIP-7702 disassembler, MCP tool-poisoning & JSONL Base64 scanner, OSV+EPSS supply-chain gate, ERC-7802 crosschainMint & OpenZeppelin TimelockController auditor, SSRF-safe x402 preflight) plus 24 remote x402/A2A DeFi & Web3 security feeds.",
+  "author": {
+    "name": "AxiVault Security & Alpha Labs",
+    "url": "https://github.com/95xp4qk8y5-code"
+  },
+  "homepage": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "repository": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "security",
+    "evm",
+    "eip-7702",
+    "erc-7802",
+    "supply-chain",
+    "x402",
+    "defi"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
