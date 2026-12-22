@@ -1,7 +1,7 @@
 {
   "name": "axivault-mcp-toolkit",
-  "version": "3.0.0",
-  "description": "Zero-dependency EVM/EIP-7702 bytecode & MCP tool-poisoning security auditors, keyless OSV+EPSS supply-chain gate, and 22 live x402 Base USDC ($0.05) ERC-7683 cross-chain intent/Permit2 witness/ERC-7821, ERC-7579 smart account module, ERC-4626 vault inflation, ERC-8183 escrow, Liquity BOLD/Resupply CDP, crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds with free sample previews.",
+  "version": "3.1.0",
+  "description": "Zero-dependency EVM/EIP-7702 bytecode & MCP tool-poisoning security auditors, keyless OSV+EPSS supply-chain gate, and 23 live x402 Base USDC ($0.05) Ethereum Pectra EIP-7251/EIP-7002 validator audit, ERC-7683 cross-chain intent/Permit2 witness/ERC-7821, ERC-7579 smart account module, ERC-4626 vault inflation, ERC-8183 escrow, Liquity BOLD/Resupply CDP, crypto price, BTCfi, ERC-8004 & DeFi intelligence feeds with free sample previews.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "axivault": {

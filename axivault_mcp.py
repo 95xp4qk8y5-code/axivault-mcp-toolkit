@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AxiVault Zero-Dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP Server (v3.0.0).
+AxiVault Zero-Dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP Server (v3.1.0).
 
 Pure Python 3.10+ standard library (`0` third-party dependencies, `0` API keys):
   1. Local Cancun/Pectra EVM Bytecode & EIP-7702 Delegation Disassembler (`audit_evm_bytecode_local`)
@@ -24,9 +24,10 @@ from typing import Any
 
 X402_ORIGIN = "https://x402.0xyyf.com"
 TOOLS_HUB_URL = "https://store.0xyyf.com/tools"
-UA = "AxiVault-MCP/3.0 (+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)"
+UA = "AxiVault-MCP/3.1 (+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)"
 
 SAMPLE_ROUTES = (
+    "pectra-validator-exit-consolidation-audit",
     "erc7683-crosschain-intent-audit",
     "erc7579-smart-account-module-audit",
     "erc4626-vault-inflation-audit",
@@ -554,6 +555,7 @@ def main() -> int:
         erc4626_feed = tool_preview_x402_sample("erc4626-vault-inflation-audit")
         erc7579_feed = tool_preview_x402_sample("erc7579-smart-account-module-audit")
         erc7683_feed = tool_preview_x402_sample("erc7683-crosschain-intent-audit")
+        pectra_feed = tool_preview_x402_sample("pectra-validator-exit-consolidation-audit")
         assert evm["verdict"] == "HIGH_RISK_DESTRUCTIVE_OR_PROXY_SINKS"
         assert mcp_scan["verdict"] == "BLOCK_TOOL_POISONING_DETECTED"
         assert pf["is_valid_x402_challenge"] is True
@@ -565,13 +567,15 @@ def main() -> int:
         assert erc4626_feed["data"].get("ok") is True
         assert erc7579_feed["data"].get("ok") is True
         assert erc7683_feed["data"].get("ok") is True
+        assert pectra_feed["data"].get("ok") is True
         print(
-            f"SELFTEST_OK v3.0.0 | local_evm={evm['verdict']} | local_poison={mcp_scan['verdict']} "
+            f"SELFTEST_OK v3.1.0 | local_evm={evm['verdict']} | local_poison={mcp_scan['verdict']} "
             f"| x402_402={pf['price_usdc']} USDC | erc8004={erc8004_feed['data']['trust_assessment']['trust_gate_verdict']} "
             f"| erc8183={erc8183_feed['data']['risk_assessment']['escrow_gate_verdict']} "
             f"| erc4626={erc4626_feed['data']['risk_assessment']['vault_gate_verdict']} "
             f"| erc7579={erc7579_feed['data']['risk_assessment']['module_gate_verdict']} "
             f"| erc7683={erc7683_feed['data']['risk_assessment']['intent_gate_verdict']} "
+            f"| pectra={pectra_feed['data']['risk_assessment']['validator_gate_verdict']} "
             f"| btc=${btcfi_feed['data']['btc_reference_mid_usd']} | cdp_tracked={cdp_feed['data']['universe_summary']['cdp_stablecoins_tracked']}"
         )
         return 0
