@@ -2,14 +2,18 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.95xp4qk8y5-code/axivault-mcp-toolkit",
   "title": "AxiVault Web3, EVM & MCP Security + x402 DeFi MCP",
-  "description": "5 keyless EVM/EIP-7702/ERC-7802, Timelock & MCP poisoning auditors, OSV+EPSS gate & 24 x402 APIs.",
-  "version": "3.2.0",
-  "websiteUrl": "https://x402.0xyyf.com/docs",
+  "description": "6 keyless EVM/EIP-7702/ERC-7802/MetaMorpho & MCP security auditors, OSV+EPSS gate & 25 x402 APIs.",
+  "version": "3.3.0",
+  "websiteUrl": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
   "repository": {
     "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
     "source": "github"
   },
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://switch402.fly.dev/s/@axi-ultra-node/mcp"
+    },
     {
       "type": "streamable-http",
       "url": "https://x402.0xyyf.com/mcp"

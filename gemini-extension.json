@@ -1,7 +1,7 @@
 {
   "name": "axivault-mcp-toolkit",
-  "version": "3.2.0",
-  "description": "5 keyless EVM/EIP-7702/ERC-7802, OpenZeppelin Timelock & MCP tool-poisoning security auditors, OSV+EPSS supply-chain gate, and 24 live x402 Base USDC ($0.05) Ethereum Pectra EIP-7251/EIP-7002, ERC-7802/TimelockController, ERC-7683, ERC-7579, ERC-4626, ERC-8183, Liquity BOLD/Resupply CDP, BTCfi, ERC-8004 & DeFi intelligence feeds with free sample previews.",
+  "version": "3.3.0",
+  "description": "6 keyless EVM/EIP-7702/ERC-7802/MetaMorpho, OpenZeppelin Timelock & MCP tool-poisoning security auditors, OSV+EPSS supply-chain gate, and 25 live x402 Base USDC ($0.05) MetaMorpho, Ethereum Pectra EIP-7251/EIP-7002, ERC-7802/TimelockController, ERC-7683, ERC-7579, ERC-4626, ERC-8183, Liquity BOLD/Resupply CDP, BTCfi, ERC-8004 & DeFi intelligence feeds with free sample previews.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "axivault": {

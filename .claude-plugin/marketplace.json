@@ -5,15 +5,15 @@
     "url": "https://github.com/95xp4qk8y5-code"
   },
   "metadata": {
-    "description": "Zero-dependency Web3, EVM/EIP-7702/ERC-7802, OpenZeppelin Timelock & MCP Tool-Poisoning Security Auditors + x402 DeFi Intelligence MCP & Skills",
-    "version": "3.2.0"
+    "description": "Zero-dependency Web3, EVM/EIP-7702/ERC-7802/MetaMorpho, OpenZeppelin Timelock & MCP Tool-Poisoning Security Auditors + x402 DeFi Intelligence MCP & Skills",
+    "version": "3.3.0"
   },
   "plugins": [
     {
       "name": "axivault-mcp-toolkit",
       "source": "./",
-      "description": "5 keyless local/RPC security tools (EVM/EIP-7702 bytecode disassembler, MCP tool-poisoning & Base64 bloat auditor, OSV+EPSS supply-chain gate, ERC-7802 & TimelockController auditor, x402 preflight) + 24 x402/A2A DeFi & Web3 security feeds.",
-      "version": "3.2.0",
+      "description": "6 keyless local/RPC security tools (EVM/EIP-7702 bytecode disassembler, MCP tool-poisoning & Base64 bloat auditor, OSV+EPSS supply-chain gate, ERC-7802 & TimelockController auditor, MetaMorpho vault timelock & guardian auditor, x402 preflight) + 25 x402/A2A DeFi & Web3 security feeds.",
+      "version": "3.3.0",
       "author": {
         "name": "AxiVault Security & Alpha Labs",
         "url": "https://github.com/95xp4qk8y5-code"
@@ -27,6 +27,7 @@
         "evm-security",
         "eip-7702",
         "erc-7802",
+        "metamorpho",
         "timelock",
         "x402",
         "defi"

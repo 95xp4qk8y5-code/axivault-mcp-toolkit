@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "axivault-mcp-toolkit"
-version = "3.2.0"
-description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server, Claude Code Plugin, Codex Plugin, ES256/EdDSA-signed A2A v1.0 agent & Gemini CLI extension: 5 keyless local/RPC security tools (Cancun/Pectra EVM & EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS supply-chain gate, ERC-7802 crosschainMint & OpenZeppelin TimelockController auditor, x402 payment preflight inspector) and 24 live Base USDC ($0.05) DeFi/security feeds."
+version = "3.3.0"
+description = "Zero-dependency Web3, EVM & MCP Security + x402 DeFi Intelligence MCP server, Claude Code Plugin, Codex Plugin, ES256/EdDSA-signed A2A v1.0 agent & Gemini CLI extension: 6 keyless local/RPC security tools (Cancun/Pectra EVM & EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS supply-chain gate, ERC-7802 crosschainMint & OpenZeppelin TimelockController auditor, MetaMorpho curated vault timelock & guardian auditor, x402 payment preflight inspector) and 25 live Base USDC ($0.05) DeFi/security feeds."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

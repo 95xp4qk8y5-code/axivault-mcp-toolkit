@@ -1,11 +1,12 @@
-# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v3.2.0`)
+# AxiVault Security, Supply-Chain, BTCfi & DeFi Intelligence (`axivault-mcp-toolkit` `v3.3.0`)
 
 You have access to the `axivault` Streamable-HTTP MCP server (`https://x402.0xyyf.com/mcp`) and optional local zero-dependency CLI (`uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit`).
 
 ## Recommended Workflow
 1. **Free Live Sample Previews (`$0.00`, Zero API Keys)**:
    - Call `preview_x402_sample` (or `GET https://x402.0xyyf.com/v1/<slug>/sample`) to inspect live market & security snapshots before any paid execution.
-2. **24 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+2. **25 Parameterized x402 v2 Feeds (`$0.05 Base USDC` flat, Pre-Settlement Input Validation)**:
+   - `metamorpho_curator_timelock_audit`: Live on-chain MetaMorpho (Morpho Blue) curated lending vault governance audit (canonical Morpho Blue singleton binding, timelock exit window, guardian veto, active `pendingGuardian`/`pendingTimelock` rotations & queue locks across 5 EVM mainnets).
    - `erc7802_crosschain_timelock_audit`: Live on-chain ERC-7802 (`0x33331994`) `crosschainMint`/`crosschainBurn` & OP Stack `SuperchainERC20` mint-authority verification plus OpenZeppelin `TimelockController` (`minDelay`, open `PROPOSER/EXECUTOR_ROLE=address(0)`) & `Governor` flash-loan voting-delay audit across 5 EVM mainnets.
    - `pectra_validator_exit_consolidation_audit`: Live Ethereum Mainnet Beacon + Execution Pectra `0x02` compounding withdrawal credentials, EIP-7002 triggerable exit fee/authority, and EIP-7251 `2048 ETH` `MaxEB` consolidation auditor.
    - `erc7683_crosschain_intent_audit`: Live on-chain ERC-7683 cross-chain intent settler (Across V3, UniswapX Priority/Dutch Reactor, CoW GPv2), Permit2 `permitWitnessTransferFrom` witness binding, ERC-7821 batch-executor `opData` drain checks & free-option decay MEV audit across 5 EVM mainnets.
